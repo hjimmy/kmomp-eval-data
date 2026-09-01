@@ -1,0 +1,9 @@
+id,distribution,arch,product
+C1,Kylin Server V10 SP3,x86_64,Kylin-Server-V10-SP3-x86_64
+C2,Kylin Server V10 SP3,aarch64,Kylin-Server-V10-SP3-aarch64
+C3,Red Hat 8.4,x86_64,RHEL-8.4-x86_64
+C4,Red Hat,aarch64,RHEL-aarch64
+C5,AlmaLinux 8.10,x86_64,AlmaLinux-8.10-x86_64
+C6,AlmaLinux 8.10,aarch64,AlmaLinux-8.10-aarch64
+C7,Rocket (Rocky 9),x86_64,Rocky-9-x86_64
+C8,Rocket (Rocky 9),aarch64,Rocky-9-aarch64

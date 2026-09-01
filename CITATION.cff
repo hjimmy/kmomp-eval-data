@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: KMOMP testbed evaluation data
+message: Test data and methods for the KMOMP testbed evaluation.
+type: dataset
+license: MIT
+authors:
+  - name: KMOMP evaluation data authors

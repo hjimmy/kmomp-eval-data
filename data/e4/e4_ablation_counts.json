@@ -1,0 +1,93 @@
+{
+  "rows": [
+    {
+      "product": "Kylin-Server-V10-SP3-x86_64",
+      "cases": 490,
+      "on_ok": 490,
+      "off_ok": 108,
+      "fail": {
+        "noarch_stamped": 270,
+        "other_product": 112
+      }
+    },
+    {
+      "product": "Kylin-Server-V10-SP3-aarch64",
+      "cases": 484,
+      "on_ok": 484,
+      "off_ok": 109,
+      "fail": {
+        "noarch_stamped": 263,
+        "other_product": 112
+      }
+    },
+    {
+      "product": "RHEL-8.4-x86_64",
+      "cases": 871,
+      "on_ok": 871,
+      "off_ok": 124,
+      "fail": {
+        "other_product": 639,
+        "noarch_stamped": 108
+      }
+    },
+    {
+      "product": "RHEL-aarch64",
+      "cases": 805,
+      "on_ok": 805,
+      "off_ok": 69,
+      "fail": {
+        "other_product": 618,
+        "noarch_stamped": 118
+      }
+    },
+    {
+      "product": "AlmaLinux-8.10-x86_64",
+      "cases": 615,
+      "on_ok": 615,
+      "off_ok": 63,
+      "fail": {
+        "other_product": 458,
+        "noarch_stamped": 94
+      }
+    },
+    {
+      "product": "AlmaLinux-8.10-aarch64",
+      "cases": 589,
+      "on_ok": 589,
+      "off_ok": 49,
+      "fail": {
+        "other_product": 453,
+        "noarch_stamped": 87
+      }
+    },
+    {
+      "product": "Rocky-9-x86_64",
+      "cases": 434,
+      "on_ok": 434,
+      "off_ok": 236,
+      "fail": {
+        "noarch_stamped": 78,
+        "other_product": 120
+      }
+    },
+    {
+      "product": "Rocky-9-aarch64",
+      "cases": 432,
+      "on_ok": 432,
+      "off_ok": 241,
+      "fail": {
+        "noarch_stamped": 160,
+        "other_product": 31
+      }
+    }
+  ],
+  "total": {
+    "cases": 4720,
+    "on_ok": 4720,
+    "off_ok": 999
+  },
+  "off_fail_first": {
+    "noarch_stamped": 1178,
+    "other_product": 2543
+  }
+}

@@ -1,0 +1,4 @@
+step,kmomp,manual,manual_over_kmomp,notes
+fleet_assessment,about 8 min per fleet,about 2 days,about 360x,200-node CentOS 7.6/7.9 subset; 2 x 24 x 60 / 8
+mean_migration,about 43 min per node,about 4 h per node,about 5.6x,(240 - 43) / 240 = 82% reduction
+cve_policy_enrollment,under 1 h and automatic,2 to 3 days per node,48x-72x,ratio uses the one-hour bound

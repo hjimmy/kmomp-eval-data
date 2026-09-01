@@ -1,0 +1,8 @@
+component,configuration
+servers_x3,"Kunpeng 920, 32 cores, 64 GB, 1 TB SSD, 10 GbE"
+servers_x2,"Hygon C86, 64 cores, 256 GB, 2 TB NVMe"
+broker,"EMQX 5.x cluster, 1 GbE"
+os,Kylin V10 SP3 2403
+migration_subset,"200 nodes from CentOS 7.6/7.9 sources; destination Kylin V10 SP3"
+baselines,"Satellite 6.14, Ansible AWX, SUSE Manager 4.3"
+wan_shaper,optional and off in this evaluation

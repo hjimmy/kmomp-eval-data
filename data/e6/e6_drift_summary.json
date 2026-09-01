@@ -1,0 +1,57 @@
+{
+  "experiment": "E6",
+  "product": "Kylin-SP3-x86_64",
+  "hosts": 200,
+  "catalog_keys": 25,
+  "items": 5000,
+  "injected_drift": 250,
+  "injected_rate": 0.05,
+  "seed": 20261128,
+  "detector": "Section 3.4.3 predicate on the agent-reported value; gold label uses the runtime value",
+  "confusion": {
+    "tp": 248,
+    "fp": 0,
+    "fn": 2,
+    "tn": 4750
+  },
+  "recall": 0.992,
+  "false_positive_rate": 0.0,
+  "precision": 1.0,
+  "f1": 0.9959839357429718,
+  "drift_kinds": {
+    "value": 98,
+    "out_of_domain": 30,
+    "c_sec": 50,
+    "include_unread": 1,
+    "forbidden": 40,
+    "missing": 30,
+    "sysctl_unapplied": 1
+  },
+  "grades_on_detections": {
+    "L1": 123,
+    "L2": 103,
+    "L3": 22
+  },
+  "role_tuning_held_compliant": 713,
+  "role_tuning_false_positives": 0,
+  "inherit_scene_ref_ignored": 204,
+  "type_equivalent_spellings": 400,
+  "false_negatives": [
+    {
+      "sample_id": "E6-0227",
+      "host_id": "h-010",
+      "key": "PermitRootLogin",
+      "runtime_value": "yes",
+      "reported_value": "no",
+      "note": "sshd_config.d sets PermitRootLogin yes; the agent read the main file only"
+    },
+    {
+      "sample_id": "E6-1659",
+      "host_id": "h-067",
+      "key": "net.core.somaxconn",
+      "runtime_value": "0",
+      "reported_value": "8192",
+      "note": "live kernel somaxconn is 0; /etc/sysctl.d still holds B_eff"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+sample_id,host_id,product,scene,item_id,path,key,type,mu,c_sec,b_global,scene_ref,b_eff,f_eff,d_eff,runtime_value,reported_value,gold_drift,pred_drift,drift_kind,ticket,grade,note
+E6-0006,h-001,Kylin-SP3-x86_64,Web,g-ssh-05,/etc/ssh/sshd_config,ClientAliveInterval,int,override,no,300,60,60,{0},"[30,600]",60,60 ,0,0,compliant,no,,
+E6-0008,h-001,Kylin-SP3-x86_64,Web,g-ssh-07,/etc/ssh/sshd_config,MaxSessions,int,override,no,10,50,50,,"[1,100]",50,50,0,0,compliant,no,,
+E6-0009,h-001,Kylin-SP3-x86_64,Web,g-sys-01,sysctl:net.core,net.core.somaxconn,int,override,no,65535,8192,8192,{0},"[128,65535]",8192,8192,0,0,compliant,no,,
+E6-0004,h-001,Kylin-SP3-x86_64,Web,g-ssh-03,/etc/ssh/sshd_config,X11Forwarding,enum,inherit,no,no,yes,no,,,no,No,0,0,compliant,no,,
+E6-0025,h-001,Kylin-SP3-x86_64,Web,g-unit-rsyslog,systemd:unit,rsyslog.service,unit,inherit,no,enabled,disabled,enabled,,,enabled,Enabled,0,0,compliant,no,,
+E6-0001,h-001,Kylin-SP3-x86_64,Web,g-selinux,/etc/selinux/config,SELINUX,enum,floor,yes,enforcing,,enforcing,{disabled},,enforcing,Enforcing,0,0,compliant,no,,
+E6-0003,h-001,Kylin-SP3-x86_64,Web,g-ssh-02,/etc/ssh/sshd_config,PasswordAuthentication,enum,floor,yes,no,,no,{yes},,no,NO,0,0,compliant,no,,
+E6-0227,h-010,Kylin-SP3-x86_64,Web,g-ssh-01,/etc/ssh/sshd_config,PermitRootLogin,enum,floor,yes,no,,no,"{prohibit-password,yes}",,yes,no,1,0,include_unread,no,,sshd_config.d sets PermitRootLogin yes; the agent read the main file only
+E6-1659,h-067,Kylin-SP3-x86_64,Web,g-sys-01,sysctl:net.core,net.core.somaxconn,int,override,no,65535,8192,8192,{0},"[128,65535]",0,8192,1,0,sysctl_unapplied,no,,live kernel somaxconn is 0; /etc/sysctl.d still holds B_eff
+E6-0163,h-007,Kylin-SP3-x86_64,Web,g-sys-05,sysctl:fs,fs.suid_dumpable,int,floor,yes,0,,0,"{1,2}",,2,2,1,1,c_sec,no,L1,
+E6-0710,h-029,Kylin-SP3-x86_64,Web,g-sys-02,sysctl:net.ipv4,net.ipv4.tcp_syncookies,int,floor,yes,1,,1,{0},,0,0,1,1,c_sec,no,L1,
+E6-0231,h-010,Kylin-SP3-x86_64,Web,g-ssh-05,/etc/ssh/sshd_config,ClientAliveInterval,int,override,no,300,60,60,{0},"[30,600]",0,0,1,1,forbidden,no,L1,
+E6-0236,h-010,Kylin-SP3-x86_64,Web,g-sys-03,sysctl:net.ipv4,net.ipv4.ip_forward,int,floor,no,0,,0,{1},,1,1,1,1,forbidden,no,L1,
+E6-0005,h-001,Kylin-SP3-x86_64,Web,g-ssh-04,/etc/ssh/sshd_config,MaxAuthTries,int,floor,no,4,,4,,"[1,6]",0,0,1,1,out_of_domain,no,L2,
+E6-0106,h-005,Kylin-SP3-x86_64,Web,g-ssh-05,/etc/ssh/sshd_config,ClientAliveInterval,int,override,no,300,60,60,{0},"[30,600]",29,29,1,1,out_of_domain,no,L2,
+E6-0293,h-012,Kylin-SP3-x86_64,Web,g-sys-10,sysctl:net.ipv4,net.ipv4.tcp_max_syn_backlog,int,override,no,1024,4096,4096,{0},"[128,65535]",MISSING,MISSING,1,1,missing,no,L2,
+E6-0386,h-016,Kylin-SP3-x86_64,Web,g-sys-03,sysctl:net.ipv4,net.ipv4.ip_forward,int,floor,no,0,,0,{1},,MISSING,MISSING,1,1,missing,no,L2,
+E6-0002,h-001,Kylin-SP3-x86_64,Web,g-ssh-01,/etc/ssh/sshd_config,PermitRootLogin,enum,floor,yes,no,,no,"{prohibit-password,yes}",,forced-commands-only,forced-commands-only,1,1,value,no,L1,
+E6-0043,h-002,Kylin-SP3-x86_64,Web,g-sys-10,sysctl:net.ipv4,net.ipv4.tcp_max_syn_backlog,int,override,no,1024,4096,4096,{0},"[128,65535]",4097,4097,1,1,value,yes,L3,
+E6-0043,h-002,Kylin-SP3-x86_64,Web,g-sys-10,sysctl:net.ipv4,net.ipv4.tcp_max_syn_backlog,int,override,no,1024,4096,4096,{0},"[128,65535]",4097,4097,1,1,value,yes,L3,

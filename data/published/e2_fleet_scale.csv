@@ -1,0 +1,5 @@
+platform,managed_fleet_scale,kind
+Satellite,~60000,documented rating
+Ansible AWX,~10000,documented rating
+SUSE Manager,~100000,documented rating
+KMOMP,200000+,Locust clients and EMQX connections; not physical machines

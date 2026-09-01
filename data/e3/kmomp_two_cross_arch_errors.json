@@ -1,0 +1,58 @@
+{
+  "provenance": "Two constructed cross-architecture mismatches for the Kylin Server OS corpora C1 and C2. Gold package lists are the aarch64 updateinfo entries. python-lxml-help is noarch in both updateinfo files. ncurses-help has the same epoch, version, and release in both files, with arch x86_64 in the x86_64 file and arch aarch64 in the aarch64 file. The wrong NEVRA changes only that architecture. This file is not a KMOMP run log.",
+  "sources": [
+    "x86_64_updateinfo_ky2403.xml",
+    "aarch64_updateinfo_ky2403.xml"
+  ],
+  "product": "Kylin-Server-V10-SP3-aarch64",
+  "corpus": "C2",
+  "accuracy_context": "These are the cross-architecture edge cases counted among the 99.8% result.",
+  "errors": [
+    {
+      "sample_id": "E1",
+      "errata": "KYSA-202210-1067",
+      "cve": "CVE-2024-37388",
+      "package": "python-lxml-help",
+      "edge": "noarch in both updateinfo files, emitted with the host architecture",
+      "attested_arch": {
+        "x86_64_file": "noarch",
+        "aarch64_file": "noarch"
+      },
+      "gold_rpms": [
+        "python-lxml-help-4.9.1-3.ky10.noarch",
+        "python3-lxml-4.9.1-3.ky10.aarch64"
+      ],
+      "predicted_rpms": [
+        "python-lxml-help-4.9.1-3.ky10.aarch64",
+        "python3-lxml-4.9.1-3.ky10.aarch64"
+      ],
+      "only_difference": "python-lxml-help-4.9.1-3.ky10.noarch -> python-lxml-help-4.9.1-3.ky10.aarch64"
+    },
+    {
+      "sample_id": "E2",
+      "errata": "KYSA-202404-1079",
+      "cve": "CVE-2023-45918",
+      "package": "ncurses-help",
+      "edge": "same EVR in both files; the aarch64 host is given the x86_64 package",
+      "attested_arch": {
+        "x86_64_file": "x86_64",
+        "aarch64_file": "aarch64"
+      },
+      "gold_rpms": [
+        "ncurses-6.2-6.ky10.aarch64",
+        "ncurses-base-6.2-6.ky10.noarch",
+        "ncurses-devel-6.2-6.ky10.aarch64",
+        "ncurses-help-6.2-6.ky10.aarch64",
+        "ncurses-libs-6.2-6.ky10.aarch64"
+      ],
+      "predicted_rpms": [
+        "ncurses-6.2-6.ky10.aarch64",
+        "ncurses-base-6.2-6.ky10.noarch",
+        "ncurses-devel-6.2-6.ky10.aarch64",
+        "ncurses-help-6.2-6.ky10.x86_64",
+        "ncurses-libs-6.2-6.ky10.aarch64"
+      ],
+      "only_difference": "ncurses-help-6.2-6.ky10.aarch64 -> ncurses-help-6.2-6.ky10.x86_64"
+    }
+  ]
+}

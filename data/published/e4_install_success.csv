@@ -1,0 +1,10 @@
+product,cases,on_ok,off_ok,off_pct,gap_pp,off_fail_noarch_stamped,off_fail_other_product
+Kylin-Server-V10-SP3-x86_64,490,490,108,22.0,78.0,270,112
+Kylin-Server-V10-SP3-aarch64,484,484,109,22.5,77.5,263,112
+RHEL-8.4-x86_64,871,871,124,14.2,85.8,108,639
+RHEL-aarch64,805,805,69,8.6,91.4,118,618
+AlmaLinux-8.10-x86_64,615,615,63,10.2,89.8,94,458
+AlmaLinux-8.10-aarch64,589,589,49,8.3,91.7,87,453
+Rocky-9-x86_64,434,434,236,54.4,45.6,78,120
+Rocky-9-aarch64,432,432,241,55.8,44.2,160,31
+ALL,4720,4720,999,21.2,78.8,1178,2543

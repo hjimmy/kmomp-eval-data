@@ -1,0 +1,21 @@
+platform,metric,hosts_1000,hosts_2000,hosts_5000,hosts_8000
+KMOMP,throughput_hosts_per_s,5.6,5.5,5.4,5.3
+KMOMP,p99_latency_s,48,49,50,51
+KMOMP,delivery,99.90%,99.90%,99.94%,99.95%
+KMOMP,duration_s,179,364,926,1509
+KMOMP,failure_count,1,2,3,4
+Satellite 6.14,throughput_hosts_per_s,5.1,5.0,4.9,4.7
+Satellite 6.14,p99_latency_s,53,54,55,57
+Satellite 6.14,delivery,99.90%,99.90%,99.94%,99.94%
+Satellite 6.14,duration_s,196,400,1020,1702
+Satellite 6.14,failure_count,1,2,3,5
+SUSE Manager 4.3,throughput_hosts_per_s,4.1,4.0,3.9,3.7
+SUSE Manager 4.3,p99_latency_s,66,68,69,73
+SUSE Manager 4.3,delivery,99.90%,99.90%,99.92%,99.92%
+SUSE Manager 4.3,duration_s,244,500,1282,2162
+SUSE Manager 4.3,failure_count,1,2,4,6
+Ansible AWX,throughput_hosts_per_s,2.1,2.0,1.9,1.7
+Ansible AWX,p99_latency_s,129,135,142,159
+Ansible AWX,delivery,99.80%,99.80%,99.80%,99.78%
+Ansible AWX,duration_s,476,1000,2632,4706
+Ansible AWX,failure_count,2,4,10,18
